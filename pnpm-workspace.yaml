@@ -2,7 +2,7 @@ packages:
     - '*-sample'
 
 catalog:
-    '@servicenow/sdk': '4.12.0'
+    '@servicenow/sdk': '4.14.3'
     '@servicenow/glide': '27.0.5'
-    '@servicenow/isomorphic-rollup': '1.3.10'
+    '@servicenow/isomorphic-rollup': '1.3.14'
     typescript: '5.8.2'
