@@ -18,7 +18,7 @@
         "@types/react": "19.x",
         "@types/react-dom": "19.x",
         "@vitejs/plugin-react": "6.x",
-        "sn-translate": "24.0.1",
+        "sn-translate": "19.1.0",
         "react": "19.x",
         "react-dom": "19.x",
         "typescript": "catalog:",
